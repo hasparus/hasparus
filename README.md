@@ -5,7 +5,7 @@ I build software for many kinds of nerds.
 Some of the most interesting things I worked on, in no particular order.
 
 - [zagrajmy](https://zagrajmy.net) - schedules and sign-ups for Polish game conventions
-- [graphql.org](https://graphql.org) - built the 2025 redesign
+- [graphql.org](https://graphql.org) - the 2025 redesign
 - [bear-fit](https://bear-fit.haspar.us) - Doodle minus the suffering, plus realtime multiplayer
 - [gist.mom](https://gist.mom) - Google Docs-style editing for GitHub Gists
 - [Little Table](https://littletable.top) - a whiteboard for nerds, with OCR search, chat and dice
