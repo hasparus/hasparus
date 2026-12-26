@@ -1,3 +1,7 @@
+I build software for many kinds of nerds.
+
+### projects
+
 Some of the most interesting things I worked on, in no particular order.
 
 - [zagrajmy](https://zagrajmy.net) - schedules and sign-ups for Polish game conventions
@@ -18,5 +22,5 @@ Some of the most interesting things I worked on, in no particular order.
 - [lezer-json-shikified](https://github.com/hasparus/lezer-json-shikified) - CodeMirror JSON highlighting that matches Shiki
 - [strict-routes](https://github.com/hasparus/strict-routes) - typed route params from template literal types
 - [nom-ts](https://github.com/hasparus/nom-ts) - nominal types for TypeScript
-- [feta](https://github.com/hasparus/feta) - light VS Code theme for dim screens
+- [feta](https://github.com/hasparus/feta) - minimalist VS Code theme for dim screens
 - [Earl](https://github.com/l2beat/earl) - ergonomic assertions for TypeScript
